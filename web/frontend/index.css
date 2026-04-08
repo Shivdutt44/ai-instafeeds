@@ -1,0 +1,73 @@
+/* Custom styles for Instafeed Setup */
+body {
+  background-color: #f6f6f7 !important; /* Standard Shopify background */
+}
+
+.instafeed-main-card {
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+.instafeed-step-active {
+  background-color: #f6f6f7;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 12px;
+}
+
+.instafeed-btn-instagram {
+  background-color: #202223 !important;
+  color: white !important;
+  border-radius: 12px;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.instafeed-btn-meta {
+  background-color: white !important;
+  border: 1px solid #d2d5d8 !important;
+  border-radius: 12px;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.instafeed-btn-instagram:hover {
+  background-color: #333 !important;
+}
+
+.instafeed-btn-meta:hover {
+  background-color: #f6f6f7 !important;
+}
+
+.instafeed-support-img {
+  border-radius: 8px;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.step-indicator {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px dashed #8c9196;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-indicator.completed {
+  border-style: solid;
+  border-color: #008060;
+  background-color: #008060;
+  color: white;
+}
